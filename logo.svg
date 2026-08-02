@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo HANKENE HOLDING">
+  <rect width="512" height="512" rx="120" fill="#0f1a10"/>
+  <circle cx="256" cy="256" r="180" fill="#1f3522"/>
+  <circle cx="256" cy="256" r="142" fill="#C9A961"/>
+  <path d="M188 168v176" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+  <path d="M188 168h136" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+  <path d="M324 168v176" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+  <path d="M188 256h136" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+  <path d="M214 168l92 88" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="20" fill="#fff"/>
+</svg>

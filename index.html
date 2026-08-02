@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HANKENE HOLDING — Groupe Familial Agro-Industriel | Casamance, Sénégal</title>
+<meta name="description" content="HANKENE HOLDING - Groupe familial agro-industriel basé à Kafountine, Ziguinchor. Agriculture, élevage, cosmétique naturelle, épices.">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="container">
+    <span class="arabic">حسبنا الله ونعم الوكيل</span>
+    <span>✉ hankenedieme@gmail.com &nbsp;|&nbsp; ☎ +221 77 245 75 96 / +221 77 622 03 07</span>
+  </div>
+</div>
+
+<!-- ============ HEADER / LOGO EN HAUT ============ -->
+<header>
+  <div class="navwrap">
+    <div class="brand">
+      <a href="index.html" class="logo-link" aria-label="Logo HANKENE HOLDING">
+        <div id="siteLogo" class="logo-text-badge">HH</div>
+      </a>
+      <div class="brand-text">
+        <div class="name">HANKENE HOLDING</div>
+        <div class="sub">Naturel · Qualité · Excellence</div>
+      </div>
+    </div>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="index.html#accueil">Accueil</a></li>
+        <li><a href="index.html#vision">Vision</a></li>
+        <li><a href="agri.html">Hankene Agri</a></li>
+        <li><a href="farm.html">Hankene Farm</a></li>
+        <li><a href="hair.html">Hankene Hair</a></li>
+        <li><a href="spice.html">Hankene Spice</a></li>
+        <li><a href="feed.html">Hankene Feed</a></li>
+        <li><a href="fresh.html">Hankene Fresh</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="burger"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="accueil">
+  <div class="hero-bg">
+    <!-- ⬇️ REMPLACER PAR LA VRAIE PHOTO DU SIÈGE -->
+    <img src="images/siege-social.jpg" alt="Siège social HANKENE HOLDING - Kharyalla, Kafountine">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tagline" id="heroTagline">Groupe Familial Agro-Industriel &nbsp;•&nbsp; Casamance, Sénégal</div>
+    <h1 id="heroMainTitle">Bâtir un héritage <em>durable</em><br>pour la Casamance</h1>
+    <p class="hero-sub" id="heroSubTitle">« Devenir le groupe agro-industriel de référence en Casamance d'ici 2040 »</p>
+    <p class="hero-arabic arabic">حسبنا الله ونعم الوكيل — Allah nous suffit, Il est le meilleur garant</p>
+    <div class="hero-buttons">
+      <a href="#filiales" class="btn btn-primary" id="heroPrimaryCta">Découvrir nos filiales</a>
+      <a href="index.html#contact" class="btn btn-outline" id="heroSecondaryCta">Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+<div class="hero-stats">
+  <div class="container">
+    <div class="stat"><b>6</b><span>Filiales</span></div>
+    <div class="stat"><b>11M</b><span>FCFA de Capital Groupe</span></div>
+    <div class="stat"><b>2026</b><span>Année de création</span></div>
+    <div class="stat"><b>2040</b><span>Vision stratégique</span></div>
+  </div>
+</div>
+
+<section class="editable-section" id="editable-panel">
+  <div class="container">
+    <div class="section-tag">Tableau de bord</div>
+    <h2 class="section-title reveal">Personnalisez votre page d’accueil</h2>
+    <div class="divider-gold"></div>
+
+    <div class="dashboard-shell reveal">
+      <div class="dashboard-tabs" aria-label="Panneaux de personnalisation">
+        <button class="tab-btn active" type="button" data-tab="home">Accueil</button>
+        <button class="tab-btn" type="button" data-tab="vision">Vision</button>
+        <button class="tab-btn" type="button" data-tab="contact">Contact</button>
+        <button class="tab-btn" type="button" data-tab="filiales">Filiales</button>
+      </div>
+
+      <div class="dashboard-body">
+        <div class="dashboard-form">
+          <div class="tab-panel active" data-panel="home">
+            <div class="editable-card">
+              <label for="logoUrlInput">Logo (URL ou chemin local)</label>
+              <input id="logoUrlInput" type="text" maxlength="300" placeholder="https://... ou /images/logo.png">
+            </div>
+            <div class="editable-card">
+              <label for="logoFileInput">Choisir un fichier local</label>
+              <input id="logoFileInput" type="file" accept="image/*">
+              <small class="helper-text">Le fichier sera chargé dans votre navigateur et affiché immédiatement.</small>
+              <div id="logoPreview" class="logo-preview"></div>
+            </div>
+            <div class="editable-card">
+              <label for="logoTextInput">Texte du badge logo</label>
+              <input id="logoTextInput" type="text" maxlength="20" placeholder="HH">
+            </div>
+            <div class="editable-card">
+              <label for="heroTaglineInput">Tagline du hero</label>
+              <input id="heroTaglineInput" type="text" maxlength="90" placeholder="Texte affiché au-dessus du titre">
+            </div>
+            <div class="editable-card">
+              <label for="heroTitleInput">Titre principal</label>
+              <input id="heroTitleInput" type="text" maxlength="80" placeholder="Titre visible dans le hero">
+            </div>
+            <div class="editable-card">
+              <label for="heroSubtitleInput">Sous-titre</label>
+              <textarea id="heroSubtitleInput" rows="3" placeholder="Texte d’introduction"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="ctaPrimaryInput">Texte du bouton principal</label>
+              <input id="ctaPrimaryInput" type="text" maxlength="40" placeholder="Ex : Découvrir nos services">
+            </div>
+            <div class="editable-card">
+              <label for="ctaSecondaryInput">Texte du bouton secondaire</label>
+              <input id="ctaSecondaryInput" type="text" maxlength="40" placeholder="Ex : Nous contacter">
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="vision">
+            <div class="editable-card">
+              <label for="visionTitleInput">Titre de la section Vision</label>
+              <input id="visionTitleInput" type="text" maxlength="70" placeholder="Ex : Notre vision">
+            </div>
+            <div class="editable-card">
+              <label for="visionTextInput">Texte de la section Vision</label>
+              <textarea id="visionTextInput" rows="4" placeholder="Texte de présentation de la vision"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="promoTitleInput">Titre du bloc promo</label>
+              <input id="promoTitleInput" type="text" maxlength="70" placeholder="Ex : Notre promesse">
+            </div>
+            <div class="editable-card">
+              <label for="promoTextInput">Texte du bloc promo</label>
+              <textarea id="promoTextInput" rows="4" placeholder="Message à afficher dans la prévisualisation"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="quoteTextInput">Citation / message de fondation</label>
+              <textarea id="quoteTextInput" rows="3" placeholder="Texte à afficher dans la citation"></textarea>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="contact">
+            <div class="editable-card">
+              <label for="contactTitleInput">Titre de la section contact</label>
+              <input id="contactTitleInput" type="text" maxlength="70" placeholder="Titre du bloc contact">
+            </div>
+            <div class="editable-card">
+              <label for="contactEmailInput">Email</label>
+              <input id="contactEmailInput" type="email" placeholder="Adresse email">
+            </div>
+            <div class="editable-card">
+              <label for="contactPhoneInput">Téléphone</label>
+              <input id="contactPhoneInput" type="text" placeholder="Numéro de téléphone">
+            </div>
+            <div class="editable-card">
+              <label for="contactAddressInput">Adresse</label>
+              <input id="contactAddressInput" type="text" placeholder="Adresse physique">
+            </div>
+            <div class="editable-card">
+              <label for="whatsappLinkInput">Lien WhatsApp</label>
+              <input id="whatsappLinkInput" type="url" placeholder="https://wa.me/221...">
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="filiales">
+            <div class="editable-card">
+              <label for="filialeSectionTitleInput">Titre de la section filiales</label>
+              <input id="filialeSectionTitleInput" type="text" maxlength="70" placeholder="Titre affiché dans la section">
+            </div>
+            <div class="editable-card">
+              <label for="filialeSectionTextInput">Texte d’introduction</label>
+              <textarea id="filialeSectionTextInput" rows="3" placeholder="Texte d’introduction de la section"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="agriTitleInput">Titre - Hankene Agri</label>
+              <input id="agriTitleInput" type="text" maxlength="50" placeholder="Nom de la filiale">
+            </div>
+            <div class="editable-card">
+              <label for="agriTextInput">Description - Hankene Agri</label>
+              <textarea id="agriTextInput" rows="3" placeholder="Description courte"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="farmTitleInput">Titre - Hankene Farm</label>
+              <input id="farmTitleInput" type="text" maxlength="50" placeholder="Nom de la filiale">
+            </div>
+            <div class="editable-card">
+              <label for="farmTextInput">Description - Hankene Farm</label>
+              <textarea id="farmTextInput" rows="3" placeholder="Description courte"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="hairTitleInput">Titre - Hankene Hair</label>
+              <input id="hairTitleInput" type="text" maxlength="50" placeholder="Nom de la filiale">
+            </div>
+            <div class="editable-card">
+              <label for="hairTextInput">Description - Hankene Hair</label>
+              <textarea id="hairTextInput" rows="3" placeholder="Description courte"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="spiceTitleInput">Titre - Hankene Spice</label>
+              <input id="spiceTitleInput" type="text" maxlength="50" placeholder="Nom de la filiale">
+            </div>
+            <div class="editable-card">
+              <label for="spiceTextInput">Description - Hankene Spice</label>
+              <textarea id="spiceTextInput" rows="3" placeholder="Description courte"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="feedTitleInput">Titre - Hankene Feed</label>
+              <input id="feedTitleInput" type="text" maxlength="50" placeholder="Nom de la filiale">
+            </div>
+            <div class="editable-card">
+              <label for="feedTextInput">Description - Hankene Feed</label>
+              <textarea id="feedTextInput" rows="3" placeholder="Description courte"></textarea>
+            </div>
+            <div class="editable-card">
+              <label for="freshTitleInput">Titre - Hankene Fresh</label>
+              <input id="freshTitleInput" type="text" maxlength="50" placeholder="Nom de la filiale">
+            </div>
+            <div class="editable-card">
+              <label for="freshTextInput">Description - Hankene Fresh</label>
+              <textarea id="freshTextInput" rows="3" placeholder="Description courte"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-preview">
+          <div class="preview-badge">Prévisualisation</div>
+          <div class="preview-stack">
+            <h3 id="previewHeroTitle">Bâtir un héritage durable pour la Casamance</h3>
+            <p id="previewHeroSubtitle">Votre message principal apparaîtra ici.</p>
+            <div class="preview-box">
+              <h4 id="previewPromoTitle">Notre promesse</h4>
+              <p id="previewPromoText">Modifiez ce texte pour afficher ce que vous souhaitez sur votre page d’accueil.</p>
+            </div>
+            <div class="preview-box preview-box-soft">
+              <h4 id="previewVisionTitle">Notre Vision</h4>
+              <p id="previewVisionText">Votre texte de vision apparaîtra ici.</p>
+            </div>
+          </div>
+          <div class="preview-contact">
+            <p id="previewContactEmail">hankenedieme@gmail.com</p>
+            <p id="previewContactPhone">+221 77 245 75 96 / +221 77 622 03 07</p>
+            <p id="previewContactAddress">Kharyalla, Kafountine, Ziguinchor, Sénégal</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="editable-actions">
+        <button type="button" id="saveEditable" class="btn btn-primary">Enregistrer</button>
+        <button type="button" id="resetEditable" class="btn btn-outline">Réinitialiser</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISION ============ -->
+<section id="vision">
+  <div class="container">
+    <div class="section-tag">Notre Raison d'Être</div>
+    <h2 class="section-title reveal" id="visionSectionTitle">Notre Vision</h2>
+    <div class="divider-gold"></div>
+    <p class="section-desc reveal" id="visionDescription">
+      Devenir le <strong>groupe agro-industriel de référence en Casamance d'ici 2040</strong>, en créant de la valeur ajoutée
+      à chaque étape de la chaîne : production agricole, élevage, transformation et commercialisation.
+      HANKENE HOLDING est un groupe familial fondé par <strong>Habibe Dième</strong>.
+    </p>
+    <div class="values-grid">
+      <div class="value-card reveal"><div class="value-icon">✓</div><h4>Intégrité</h4><p>Transparence dans toutes nos opérations.</p></div>
+      <div class="value-card reveal"><div class="value-icon">⚙</div><h4>Travail Bien Fait</h4><p>Respect des engagements pris.</p></div>
+      <div class="value-card reveal"><div class="value-icon">✦</div><h4>Innovation & Qualité</h4><p>Amélioration constante de nos produits.</p></div>
+      <div class="value-card reveal"><div class="value-icon">🌱</div><h4>Ancrage Territorial</h4><p>Emplois locaux, formation des jeunes.</p></div>
+      <div class="value-card reveal"><div class="value-icon">☘</div><h4>Respect & Traditions</h4><p>Environnement et populations locales.</p></div>
+      <div class="value-card reveal"><div class="value-icon">★</div><h4>Excellence Client</h4><p>Un service irréprochable.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="quote-block">
+  <span class="arabic">حسبنا الله ونعم الوكيل</span>
+  <p id="quoteText">« Aujourd'hui, je suis prêt à lancer HANKENE HOLDING, un groupe familial qui va créer des emplois
+  en Casamance et assurer l'avenir de notre famille pour les générations à venir. »</p>
+  <div class="signature">— Habibe Dième, Fondateur & PDG</div>
+</div>
+
+<section class="bg-dark">
+  <div class="container">
+    <div class="section-tag section-tag-accent">Chiffres-clés</div>
+    <h2 class="section-title reveal">Une ambition structurée et mesurable</h2>
+    <div class="divider-gold"></div>
+    <div class="stats-grid reveal">
+      <div class="stat-card"><b>6</b><span>Filiales actives</span></div>
+      <div class="stat-card"><b>+30</b><span>Villes et villages desservis</span></div>
+      <div class="stat-card"><b>100%</b><span>Valeur ajoutée locale</span></div>
+      <div class="stat-card"><b>2040</b><span>Objectif d'expansion stratégique</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-alt" id="why-us">
+  <div class="container">
+    <div class="section-tag">Pourquoi nous choisir</div>
+    <h2 class="section-title reveal">Un groupe engagé, local et durable</h2>
+    <div class="divider-gold"></div>
+    <div class="benefits-grid reveal">
+      <div class="benefit-card">
+        <h3>Écosystème complet</h3>
+        <p>De l'agriculture à la transformation, chaque filiale contribue à une chaîne de valeur forte et cohérente.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Création d'emplois</h3>
+        <p>Le groupe soutient activement l’emploi local, la formation des jeunes et le développement des communautés.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Qualité et innovation</h3>
+        <p>Chaque activité s’appuie sur des standards de qualité, un suivi rigoureux et une amélioration continue.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Vision à long terme</h3>
+        <p>HANKENE HOLDING construit une présence durable en Casamance avec une ambition claire pour 2040.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILIALES (avec liens vers pages dédiées) ============ -->
+<section id="filiales" class="bg-alt">
+  <div class="container">
+    <div class="section-tag">Notre Écosystème</div>
+    <h2 class="section-title reveal" id="filialeSectionTitle">Les Six Filiales du Groupe</h2>
+    <div class="divider-gold"></div>
+    <p class="section-desc reveal" id="filialeSectionText">Cliquez sur chaque filiale pour découvrir son activité en détail.</p>
+
+    <div class="filiales-grid">
+
+      <div class="filiale-card reveal filiale-agri">
+        <div class="filiale-head">
+          <div class="fnum">Filiale 01 · Juillet 2027</div>
+          <h3 id="agriCardTitle">Hankene Agri</h3>
+          <div class="sector">Labour mécanisé & Cultures</div>
+        </div>
+        <div class="filiale-body">
+          <p id="agriCardText">Services de labour mécanisé, culture de céréales et d'oléagineux, location de matériel agricole.</p>
+          <div class="filiale-meta"><span class="tag">Capital 1M FCFA</span><span class="tag">Kafesse</span></div>
+        </div>
+        <a href="agri.html" class="filiale-link" id="agriCardLink">Découvrir →</a>
+      </div>
+
+      <div class="filiale-card reveal filiale-farm">
+        <div class="filiale-head">
+          <div class="fnum">Filiale 02 · 2029</div>
+          <h3 id="farmCardTitle">Hankene Farm</h3>
+          <div class="sector">Élevage Bovin Laitier</div>
+        </div>
+        <div class="filiale-body">
+          <p id="farmCardText">Élevage de vaches laitières améliorées, production de lait, insémination artificielle.</p>
+          <div class="filiale-meta"><span class="tag">Capital 1M FCFA</span><span class="tag">Ziguinchor</span></div>
+        </div>
+        <a href="farm.html" class="filiale-link" id="farmCardLink">Découvrir →</a>
+      </div>
+
+      <div class="filiale-card reveal filiale-hair">
+        <div class="filiale-head">
+          <div class="fnum">Filiale 03 · Mars 2027</div>
+          <h3 id="hairCardTitle">Hankene Hair</h3>
+          <div class="sector">Cosmétique Capillaire Naturelle</div>
+        </div>
+        <div class="filiale-body">
+          <p id="hairCardText">Fabrication de produits capillaires naturels à base de karité et huile de coco.</p>
+          <div class="filiale-meta"><span class="tag">Capital 1M FCFA</span><span class="tag">100% Naturel</span></div>
+        </div>
+        <a href="hair.html" class="filiale-link" id="hairCardLink">Découvrir →</a>
+      </div>
+
+      <div class="filiale-card reveal filiale-spice">
+        <div class="filiale-head">
+          <div class="fnum">Filiale 04 · Mars 2027</div>
+          <h3 id="spiceCardTitle">Hankene Spice</h3>
+          <div class="sector">Épices & Condiments</div>
+        </div>
+        <div class="filiale-body">
+          <p id="spiceCardText">Conditionnement d'épices locales, mélanges signature, distribution et export.</p>
+          <div class="filiale-meta"><span class="tag">Capital 1M FCFA</span><span class="tag">Épices Casamance</span></div>
+        </div>
+        <a href="spice.html" class="filiale-link" id="spiceCardLink">Découvrir →</a>
+      </div>
+
+      <div class="filiale-card reveal filiale-feed">
+        <div class="filiale-head">
+          <div class="fnum">Filiale 05 · 2029</div>
+          <h3 id="feedCardTitle">Hankene Feed</h3>
+          <div class="sector">Aliments pour Bétail</div>
+        </div>
+        <div class="filiale-body">
+          <p id="feedCardText">Fabrication d'aliments granulés et concentrés, valorisation des sous-produits agricoles.</p>
+          <div class="filiale-meta"><span class="tag">Capital 1M FCFA</span><span class="tag">Granulés</span></div>
+        </div>
+        <a href="feed.html" class="filiale-link" id="feedCardLink">Découvrir →</a>
+      </div>
+
+      <div class="filiale-card reveal filiale-fresh">
+        <div class="filiale-head">
+          <div class="fnum">Filiale 06 · 2030</div>
+          <h3 id="freshCardTitle">Hankene Fresh</h3>
+          <div class="sector">Jus de Fruits Naturels</div>
+        </div>
+        <div class="filiale-body">
+          <p id="freshCardText">Transformation de fruits locaux en jus, distribution vers écoles, hôtels, export.</p>
+          <div class="filiale-meta"><span class="tag">Capital 1M FCFA</span><span class="tag">Export Gambie</span></div>
+        </div>
+        <a href="fresh.html" class="filiale-link" id="freshCardLink">Découvrir →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORGANIGRAMME ============ -->
+<section class="bg-dark">
+  <div class="container">
+    <div class="section-tag section-tag-green">Gouvernance</div>
+    <h2 class="section-title reveal">Organigramme du Groupe</h2>
+    <div class="divider-gold"></div>
+    <div class="org-chart reveal">
+      <div class="org-top">HABIBE DIÈME — PDG HANKENE HOLDING</div>
+      <div class="org-line"></div>
+      <div class="org-branches">
+        <div class="org-branch">
+          <div class="node">Ousmane Sané<br><span class="sub">Chef d'exploitation</span></div>
+          <div class="sub org-sub">Agri · Farm</div>
+        </div>
+        <div class="org-branch">
+          <div class="node">Selli Dembele<br><span class="sub">Directrice Générale</span></div>
+          <div class="sub org-sub">Hair · Spice</div>
+        </div>
+        <div class="org-branch">
+          <div class="node">À recruter 2029-2030</div>
+          <div class="sub org-sub">Feed · Fresh</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPE ============ -->
+<section class="bg-alt" id="equipe">
+  <div class="container">
+    <div class="section-tag">Nos Dirigeants</div>
+    <h2 class="section-title reveal">L'Équipe de Direction</h2>
+    <div class="divider-gold"></div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <!-- ⬇️ REMPLACER PAR LA VRAIE PHOTO -->
+          <img src="images/habibe-dieme.jpg" alt="Habibe Dième" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'initials\'>HD</div>'">
+        </div>
+        <h4>Habibe Dième</h4>
+        <div class="role">Fondateur & PDG</div>
+        <p>Vision stratégique, gestion financière globale et supervision de l'ensemble des filiales du groupe.</p>
+        <div class="contact-mini">+221 77 245 75 96</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <img src="images/ousmane-sane.jpg" alt="Ousmane Sané" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'initials\'>OS</div>'">
+        </div>
+        <h4>Ousmane Sané</h4>
+        <div class="role">Chef d'exploitation — Agri & Farm</div>
+        <p>Cultivateur reconnu pour son honnêteté et son expertise. Associé à hauteur de 20% (évolutif).</p>
+        <div class="contact-mini">+221 77 050 19 50</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <img src="images/selli-dembele.jpg" alt="Selli Dembele" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'initials\'>SD</div>'">
+        </div>
+        <h4>Selli Dembele</h4>
+        <div class="role">Directrice Générale — Hair & Spice</div>
+        <p>Titulaire d'un Master en Commerce International. Pilote le développement commercial.</p>
+        <div class="contact-mini">+221 77 380 59 63</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALENDRIER ============ -->
+<section>
+  <div class="container">
+    <div class="section-tag">Feuille de Route</div>
+    <h2 class="section-title reveal">Calendrier de Déploiement 2026 – 2027</h2>
+    <div class="divider-gold"></div>
+    <div class="timeline">
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-date">Décembre 2026</div><h4>Création Juridique</h4><p>Signature des statuts, dépôt du capital (8M FCFA), dossier RCCM.</p></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-date">Janvier 2027</div><h4>Immatriculation</h4><p>RCCM, NINEA, comptes bancaires, dépôt des marques OAPI.</p></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-date">Mars 2027</div><h4>Lancement Hair & Spice</h4><p>Production et lancement commercial.</p></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-date">Juillet 2027</div><h4>Lancement Agri</h4><p>Premier labour, semis, suivi GPS.</p></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-date">Décembre 2027</div><h4>Premier Bilan</h4><p>Clôture comptable et planification 2028.</p></div>
+    </div>
+
+    <h3 class="objectives-title">Objectifs Financiers par Période</h3>
+    <table class="objectifs-table">
+      <tr><th>Période</th><th>Jalons</th><th>Objectif Financier</th></tr>
+      <tr><td>Année 1 — 2027</td><td>Création + démarrage Agri/Hair/Spice</td><td>6 à 11 M FCFA</td></tr>
+      <tr><td>2028-2029</td><td>Démarrage Farm & Feed, extension</td><td>15 à 25 M FCFA</td></tr>
+      <tr><td>2030-2032</td><td>Démarrage Fresh, retour du fondateur</td><td>30 à 50 M FCFA</td></tr>
+      <tr><td>2033-2040</td><td>Groupe consolidé, transmission</td><td>200 à 500 M FCFA</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="bg-alt" id="contact">
+  <div class="container">
+    <div class="section-tag">Restons en Contact</div>
+    <h2 class="section-title reveal" id="contactSectionTitle">Contactez HANKENE HOLDING</h2>
+    <div class="divider-gold"></div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <h3>Informations de Contact</h3>
+        <div class="contact-item"><div class="icon">📍</div><div><h5>Siège Social</h5><p id="contactAddress">Kharyalla, Kafountine, Bignona<br>Ziguinchor, Sénégal</p></div></div>
+        <div class="contact-item"><div class="icon">✉</div><div><h5>Email</h5><p id="contactEmail">hankenedieme@gmail.com</p></div></div>
+        <div class="contact-item"><div class="icon">☎</div><div><h5>Téléphone</h5><p id="contactPhone">+221 77 245 75 96<br>+221 77 622 03 07</p></div></div>
+        <div class="contact-quick-actions">
+          <a href="https://wa.me/221772457596" class="quick-action whatsapp" id="whatsappLink" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a href="mailto:hankenedieme@gmail.com" class="quick-action mail">✉ Email</a>
+        </div>
+        <div class="map-card">
+          <iframe src="https://www.google.com/maps?q=Kafountine%20Ziguinchor%20Senegal&z=12&output=embed" loading="lazy" title="Carte HANKENE HOLDING"></iframe>
+        </div>
+        <p class="arabic contact-arabic">حسبنا الله ونعم الوكيل</p>
+      </div>
+      <div class="contact-form reveal">
+        <h3>Envoyez-nous un message</h3>
+        <p class="small">Nous répondons généralement sous 48h.</p>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group"><label for="name">Nom complet</label><input id="name" type="text" name="name" required autocomplete="name" placeholder="Votre nom complet"></div>
+            <div class="form-group"><label for="phone">Téléphone</label><input id="phone" type="tel" name="phone" autocomplete="tel" placeholder="Votre numéro"></div>
+          </div>
+          <div class="form-group"><label for="email">Email</label><input id="email" type="email" name="email" required autocomplete="email" placeholder="Votre adresse email"></div>
+          <div class="form-group">
+            <label for="subject">Filiale concernée</label>
+            <select id="subject" name="subject" title="Sélectionner la filiale concernée">
+              <option value="Général">Général</option><option value="Hankene Agri">Hankene Agri</option><option value="Hankene Farm">Hankene Farm</option>
+              <option value="Hankene Hair">Hankene Hair</option><option value="Hankene Spice">Hankene Spice</option><option value="Hankene Feed">Hankene Feed</option><option value="Hankene Fresh">Hankene Fresh</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" required placeholder="Décrivez votre demande"></textarea></div>
+          <button class="btn-submit" type="submit">Envoyer le message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="container">
+    <h3>Prêt à construire l’avenir avec HANKENE HOLDING ?</h3>
+    <p>Nous sommes à l’écoute de partenaires, investisseurs et clients qui partagent notre vision de développement durable.</p>
+    <a href="index.html#contact" class="btn btn-primary">Nous contacter</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-mark" aria-label="Logo HANKENE HOLDING">
+          <svg viewBox="0 0 512 512" role="img" aria-hidden="true">
+            <rect width="512" height="512" rx="120" fill="#0f1a10"/>
+            <circle cx="256" cy="256" r="180" fill="#1f3522"/>
+            <circle cx="256" cy="256" r="142" fill="#C9A961"/>
+            <path d="M188 168v176" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+            <path d="M188 168h136" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+            <path d="M324 168v176" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+            <path d="M188 256h136" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+            <path d="M214 168l92 88" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+            <circle cx="256" cy="256" r="20" fill="#fff"/>
+          </svg>
+        </div>
+        <span class="footer-arabic arabic">حسبنا الله ونعم الوكيل</span>
+        <p>Groupe familial agro-industriel basé en Casamance, engagé pour le développement local et l'excellence.</p>
+      </div>
+      <div><h5>Navigation</h5><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#vision">Vision</a></li>
+        <li><a href="index.html#equipe">Équipe</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul></div>
+      <div><h5>Nos Filiales</h5><ul>
+        <li><a href="agri.html">Hankene Agri</a></li>
+        <li><a href="farm.html">Hankene Farm</a></li>
+        <li><a href="hair.html">Hankene Hair</a></li>
+        <li><a href="spice.html">Hankene Spice</a></li>
+        <li><a href="feed.html">Hankene Feed</a></li>
+        <li><a href="fresh.html">Hankene Fresh</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>Kharyalla, Kafountine</li><li>Ziguinchor, Sénégal</li>
+        <li>hankenedieme@gmail.com</li><li>+221 77 245 75 96</li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 HANKENE HOLDING. Tous droits réservés. &nbsp;|&nbsp; <span class="arabic">حسبنا الله ونعم الوكيل</span></div>
+</footer>
+
+<script src="js/script.js"></script>
+  <a href="https://wa.me/221772457596" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contacter HANKENE HOLDING sur WhatsApp">💬</a>
+</body>
+</html>
